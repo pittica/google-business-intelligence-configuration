@@ -61,6 +61,11 @@ exports.config = (config = {}) => {
     date: {
       format: "YYYY-MM-DD",
     },
+    places: {
+      includedTypes: ["store"],
+      count: false,
+      radius: 500,
+    },
   }
 
   global.config = {
